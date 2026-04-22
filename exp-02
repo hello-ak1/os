@@ -1,0 +1,59 @@
+mkdir prac1
+
+cd prac1
+
+
+touch exp1
+
+echo "linux" > exp1
+
+echo "iot" >> exp1
+
+echo "dbms" >> exp1
+
+echo "ct" >> exp1
+
+
+Ls -l
+
+
+cat exp1
+
+sort exp1
+
+head -2 exp1
+
+tail -2 exp1
+
+
+touch exp2
+
+echo "exp2" > exp2
+
+
+ls -l
+
+
+grep "ct" exp2
+
+awk '{print $1}' exp2
+
+
+mkdir prac2
+
+ls
+
+
+rmdir prac2
+
+ls
+
+
+chmod 755 exp2
+
+ls -l
+
+
+ps
+
+top
